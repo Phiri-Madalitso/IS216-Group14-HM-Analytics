@@ -17,7 +17,7 @@ One year of H&M transaction and loyalty club data (23 Sep 2019 – 22 Sep 2020):
 
 - **KNIME:** KNIME Analytics Platform 5.12 (File > Import KNIME Workflow).
 - **Power BI:** Power BI Desktop (open the `.pbit`; it asks for the data source).
-- **Dashboard PDF:** can be viewed directly in the browser.
+- **Dashboard PDF:** [open or download the PDF](https://github.com/Phiri-Madalitso/IS216-Group14-HM-Analytics/raw/main/powerbi/IS216_Group14_Dashboard.pdf) (if the preview on GitHub does not load, use the download button or this link).
 
 ## Data
 
