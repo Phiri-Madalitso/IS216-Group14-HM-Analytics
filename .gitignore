@@ -1,0 +1,8 @@
+*.csv
+*.pbix
+*_with_data.knwf
+*.zip
+data/
+Thumbs.db
+desktop.ini
+.DS_Store
