@@ -21,7 +21,7 @@ One year of H&M transaction and loyalty club data (23 Sep 2019 – 22 Sep 2020):
 
 ## Data
 
-The H&M dataset is not included in this repository. It comes from the Kaggle competition "H&M Personalized Fashion Recommendations" (https://www.kaggle.com/competitions/h-and-m-personalized-fashion-recommendations), and its rules do not allow redistribution. Download it from Kaggle after accepting the rules. The workflows with data were delivered through the course submission system.
+The H&M dataset is not included in this repository. It comes from the Kaggle competition "H&M Personalized Fashion Recommendations" (https://www.kaggle.com/competitions/h-and-m-personalized-fashion-recommendations), and its rules do not allow redistribution. Download it from Kaggle after accepting the rules. The workflows with data are shared with the course staff via Google Drive (link in the report).
 
 ## Authors
 
