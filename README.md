@@ -1,35 +1,34 @@
-# IS-216 Data Science Applications – Group 14: H&M Customer Analytics
+# H&M Customer Analytics
 
-One year of H&M transaction and loyalty club data (23 Sep 2019 – 22 Sep 2020; the prediction model uses orders from 24 Jun 2019): k-means customer segmentation (RFM), channel analysis, a logistic regression model predicting 90-day inactivity, a repurchase campaign proposal, and a Power BI CEO dashboard.
+IS-216 Data Science Applications, University of Agder, fall 2026. Group 14.
 
-## Contents
+We used one year of H&M transaction data (23 September 2019 to 22 September 2020) to segment customers, predict which loyalty club members are likely to stop buying, and build a dashboard for the CEO.
 
-| Path | Part of the report |
+## Files
+
+| File | Report section |
 |---|---|
-| `knime/IS216_HM_Customer_Analysis.knwf` | Data preparation and Part 1C (channel analysis); box 6 exports the orders for Part 2A |
-| `knime/IS216_1b_Segmentation.knwf` | Part 1B (segmentation) |
-| `knime/IS216_2a_Prediction_Without_Membership.knwf` | Part 2A (prediction model) |
-| `powerbi/IS216_Group14_Dashboard.pdf` | Part 3 (all six dashboard pages: CEO Overview, Sales, Customers, Marketing, Churn Rate, Product Categories) |
-| `powerbi/IS216_Group14_Dashboard.pbit` | Part 3 (Power BI template without data) |
-| `report/` | The full report (PDF) |
+| `knime/IS216_HM_Customer_Analysis.knwf` | Data preparation and Part 1C. Box 6 prepares the orders for Part 2A. |
+| `knime/IS216_1b_Segmentation.knwf` | Part 1B, customer segmentation |
+| `knime/IS216_2a_Prediction_Without_Membership.knwf` | Part 2A, prediction model |
+| `powerbi/IS216_Group14_Dashboard.pbit` | Part 3, dashboard template without data |
+| `powerbi/IS216_Group14_Dashboard.pdf` | Part 3, all six dashboard pages |
+| `report/` | The report |
 
-## How to open
+## How to run
 
-- **KNIME:** KNIME Analytics Platform 5.12 (File > Import KNIME Workflow).
-- **Power BI:** Power BI Desktop (open the `.pbit`; it asks for the data source).
-- **Dashboard PDF:** [open or download the PDF](https://github.com/Phiri-Madalitso/IS216-Group14-HM-Analytics/raw/main/powerbi/IS216_Group14_Dashboard.pdf) (if the preview on GitHub does not load, use the download button or this link).
+The H&M data are not included. Kaggle's competition rules do not allow us to share them.
 
-## Data
+1. Download the dataset from [Kaggle](https://www.kaggle.com/competitions/h-and-m-personalized-fashion-recommendations) and accept the rules.
+2. Import the workflows in KNIME Analytics Platform 5.12 and point the CSV Reader nodes to your copy of the data.
+3. Run the workflows in this order:
+   - `IS216_HM_Customer_Analysis` creates `HM_final_table.csv` and `HM_orders_for_model.csv`
+   - `IS216_1b_Segmentation` creates `customer_segments.csv`
+   - `IS216_2a_Prediction_Without_Membership` reads the two files above
+4. Open the `.pbit` in Power BI Desktop and select `HM_final_table.csv` and `customer_segments.csv` when asked.
 
-The H&M dataset is not included in this repository. It comes from the Kaggle competition "H&M Personalized Fashion Recommendations" (https://www.kaggle.com/competitions/h-and-m-personalized-fashion-recommendations), and its rules do not allow redistribution. Download it from Kaggle after accepting the rules. The workflows with data are shared with the course staff via Google Drive (link in the report).
+The workflows with data are shared with the course staff on Google Drive (link in the report).
 
-## Authors
+## Group 14
 
-Group 14, IS-216, University of Agder, Fall 2026:
-
-- Marion
-- Efekaan
-- Dennis
-- Noa
-- Hildid
-- Madalitso
+Marion Natcha Rasmussen, Madalitso P. Skjelnes, Efe Kaan Eksi, Noa Vincent Nordén, Dennis Tea, Hildid Said Mahamud Musse
