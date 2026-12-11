@@ -13,7 +13,6 @@ We used one year of H&M transaction data (23 September 2019 to 22 September 2020
 | `knime/IS216_2a_Prediction_Without_Membership.knwf` | Part 2A, prediction model |
 | `powerbi/IS216_Group14_Dashboard.pbit` | Part 3, dashboard template without data |
 | `powerbi/IS216_Group14_Dashboard.pdf` | Part 3, all six dashboard pages |
-| `report/` | The report |
 
 ## How to run
 
