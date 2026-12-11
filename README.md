@@ -1,12 +1,12 @@
 # IS-216 Data Science Applications – Group 14: H&M Customer Analytics
 
-One year of H&M transaction and loyalty club data (23 Sep 2019 – 22 Sep 2020): k-means customer segmentation (RFM), channel analysis, a logistic regression model predicting 90-day inactivity, a repurchase campaign proposal, and a Power BI CEO dashboard.
+One year of H&M transaction and loyalty club data (23 Sep 2019 – 22 Sep 2020; the prediction model uses orders from 24 Jun 2019): k-means customer segmentation (RFM), channel analysis, a logistic regression model predicting 90-day inactivity, a repurchase campaign proposal, and a Power BI CEO dashboard.
 
 ## Contents
 
 | Path | Part of the report |
 |---|---|
-| `knime/IS216_HM_Customer_Analysis.knwf` | Data preparation and Part 1C (channel analysis) |
+| `knime/IS216_HM_Customer_Analysis.knwf` | Data preparation and Part 1C (channel analysis); box 6 exports the orders for Part 2A |
 | `knime/IS216_1b_Segmentation.knwf` | Part 1B (segmentation) |
 | `knime/IS216_2a_Prediction_Without_Membership.knwf` | Part 2A (prediction model) |
 | `powerbi/IS216_Group14_Dashboard.pdf` | Part 3 (all six dashboard pages: CEO Overview, Sales, Customers, Marketing, Churn Rate, Product Categories) |
