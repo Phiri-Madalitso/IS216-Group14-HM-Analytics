@@ -27,7 +27,7 @@ The H&M data are not included. Kaggle's competition rules do not allow us to sha
    - `IS216_2a_Prediction_Without_Membership` reads the two files above
 4. Open the `.pbit` in Power BI Desktop and select `HM_final_table.csv` and `customer_segments.csv` when asked.
 
-The workflows with data are shared with the course staff on Google Drive (link in the report).
+The dataset is shared with the course staff on Google Drive (link in the report).
 
 ## Group 14
 
